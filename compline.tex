@@ -1,0 +1,52 @@
+% !TEX program = LuaLaTeX+se
+
+\documentclass[11pt]{book}
+
+\usepackage{editioludovicana}
+\pagestyle{fancy}
+\fancypagestyle{plain}
+{
+\fancyhead{}
+\renewcommand{\headrulewidth}{0pt}
+}
+\fancypagestyle{firstpage}[plain]
+
+\begin{document}
+
+\thispagestyle{firstpage}
+\fancyhead[C]{Ad Completorium}
+\fancyhead[LE, RO]{\thepage}
+\include{ordinary}
+\include{sunday}
+
+\thispagestyle{firstpage}
+\fancyhead[C]{Feria II}
+\fancyhead[LE, RO]{\thepage}
+\include{monday}
+
+\thispagestyle{firstpage}
+\fancyhead[C]{Feria III}
+\fancyhead[LE, RO]{\thepage}
+\include{tuesday}
+
+\thispagestyle{firstpage}
+\fancyhead[C]{Feria IV}
+\fancyhead[LE, RO]{\thepage}
+\include{wednesday}
+
+\thispagestyle{firstpage}
+\fancyhead[C]{Feria V}
+\fancyhead[LE, RO]{\thepage}
+\include{thursday}
+
+\thispagestyle{firstpage}
+\fancyhead[C]{Feria VI}
+\fancyhead[LE, RO]{\thepage}
+\include{friday}
+
+\thispagestyle{firstpage}
+\fancyhead[C]{Sabbato}
+\fancyhead[LE, RO]{\thepage}
+\include{saturday}
+
+\end{document}
